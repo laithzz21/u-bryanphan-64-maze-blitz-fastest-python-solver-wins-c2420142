@@ -1,0 +1,1 @@
+Fast exact BFS maze solver: byte-level parsing, wall-padded flat bytearray grid (no bounds checks), visited cells overwritten as walls, list queue with head index, level distance tracking and early exit on reaching E. Reads /input/<id>.in -> /output/<id>.out, with stdin->stdout fallback.
